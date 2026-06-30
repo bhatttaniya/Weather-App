@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <div class=" weather-container">
+        <div class="header">
+            <div class="search-box">
+                <h2 style="font-size: 20px;"><i class="fa-solid fa-cloud-sun"></i> Weather App</h2>
+            </div>
+            <div class="search-box">
+                <input type="text" class="input" id="input" placeholder="Search City...">
+                <button class="button" id="button">Search</button>
+            </div>
+        </div>
+        <p id="loading"></p>
+        <div class="weather-card">
+            <div class="left">
+                <h1 id="city">DEHRADUN, IN</h1>
+                <p id="date">Wednesday, 15 May 2024</p>
+
+                <h2 id="temp" style="font-size: 44px;">28°C</h2>
+                <h3 id="description" style="font-size: 15px;">Clear Sky</h3>
+                <div class="extra-info">
+                    <p id="feels-like">🌡️ Feels Like 29°C</p>
+                </div>
+            </div>
+
+            <div class="center">
+                <img id="weather-icon" src="images/sun and cloud.png.png" style="height: 300px; width: 300px;" alt="Weather">
+            </div>
+
+
+            <div class="right">
+                <div class="info-box">
+                    <span> <i class="bi bi-droplet-fill"></i> Humidity</span>
+                    <strong id="humidity">65%</strong>
+                </div>
+                <div class="info-box">
+                    <span><i class="bi bi-wind"></i> Wind Speed</span>
+                    <strong id="wind">12Km/h</strong>
+                </div>
+                <div class="info-box">
+                    <span><i class="bi bi-eye-fill"></i> Visibility</span>
+                    <strong id="visibility">10km</strong>
+                </div>
+                <div class="info-box">
+                    <span><i class="bi bi-speedometer2"></i> Pressure</span>
+                    <strong id="pressure">1012hPa</strong>
+                </div>
+                <div class="info-box">
+                    <span> <i class="bi bi-sunrise-fill"></i> Sunrise</span>
+                    <strong id="sunrise">5:24am</strong>
+                </div>
+                <div class="info-box">
+                    <span> <i class="bi bi-sunset"></i> Sunset</span>
+                    <strong id="sunset">6:15pm</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="forecast">
+            <h3 style="font-size: 15px;">5 Day Forecast</h3>
+
+            <div class="forecast-cards" id="forecast-cards">
+                
+                 <!-- <div class="forecast-card">
+                    <h4>Mon</h4>
+                    <img src="images/sunny.png.svg" style="height: 50px; width: 50px;" alt="">
+                    <div class="forecast-card-p">
+                        <p>29°C / 20°C</p>
+                        <p style="font-size: 12px;">Sunny</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <h4>Tue</h4>
+                    <img src="images/sun.png" style="height: 50px; width: 50px;" alt="">
+                    <div class="forecast-card-p">
+                        <p>27°C / 18°C</p>
+                        <p style="font-size: 12px;">Light Rain</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <h4>Wed</h4>
+                    <img src="images/partly cloud.png.svg" style="height: 50px; width: 50px;" alt="">
+                    <div class="forecast-card-p">
+                        <p>30°C / 22°C</p>
+                        <p style="font-size: 12px;">Partly cloud</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <h4>Thu</h4>
+                    <img src="images/sun.png" style="height: 50px; width: 50px;" alt="">
+                    <div class="forecast-card-p">
+                        <p>25°C / 17°C</p>
+                        <p style="font-size: 12px;">Rain</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <h4>Fri</h4>
+                    <img src="images/sunny.png.svg" style="height: 50px; width: 50px;" alt="">
+                    <div class="forecast-card-p">
+                        <p style="font-size: 15px;">31°C / 22°C</p>
+                        <p style="font-size: 12px;">Sunny</p>
+                    </div>
+
+                </div> -->
+
+            </div>
+
+        </div>
+    </div>
+    <script src="API.js"></script>
+</body>
+
+</html>
